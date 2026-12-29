@@ -1,0 +1,16 @@
+{
+  "name": "MUJK",
+  "short_name": "MUJK",
+  "description": "この端末に保存したMP3をオフラインで楽しめる音楽プレーヤー",
+  "lang": "ja",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101012",
+  "theme_color": "#101012",
+  "icons": [
+    {"src":"./icon-192.png","type":"image/png","sizes":"192x192"},
+    {"src":"./icon-512.png","type":"image/png","sizes":"512x512","purpose":"any maskable"}
+  ]
+}
